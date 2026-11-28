@@ -30,7 +30,7 @@ This project gave me an opportunity to experiment with different features and un
 - Admin Dashboard
 
 ## Project Structure
-
+```text
 shopping-site/
 │
 ├── app.py
@@ -40,6 +40,7 @@ shopping-site/
 ├── templates/
 ├── static/
 └── products/
+```
 
 ## How to Run Locally
 
